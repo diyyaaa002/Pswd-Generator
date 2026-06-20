@@ -2,7 +2,7 @@ import React from 'react'
 // import APG from './Project1';
 // import ToDoList from './ToDoList';
 // import RegistrationForm from './RegistrationForm';
-import WeatherApplication from './WeatherApplication'
+// import WeatherApplication from './WeatherApplication'
 // import { BrowserRouter as Router,Routes,Route} from 'react-router-dom';
 // import Resume_writer from './Resume_writer';
 // import LoginForm from './LoginForm';
@@ -68,7 +68,7 @@ import WeatherApplication from './WeatherApplication'
 // import Skills_Student_Main from './Skills_Student_Main';
 // import WeatherAppication from './WeatherApplication'
 // import Mini_Calender from './Mini_Calender'
-// import Automatic_Password_Generator from './Automatic_Password_Generator';
+import Automatic_Password_Generator from './Automatic_Password_Generator';
 // import Project1 from './Project1'
 //import Automatic_OTP_Generator from './Automatic_OTP_Generator'
 // import Expense2 from './Expense2'
@@ -215,12 +215,12 @@ Red
 {/* <MovieSelector/> */}
 {/* <WeatherAppication/> */}
 {/* <Mini_Calender/> */}
-{/* <Automatic_Password_Generator/> */}
+<Automatic_Password_Generator/>
 {/* <Project1/> */}
 {/* <Automatic_OTP_Generator/> */}
 {/* <Expense2/> */}
 {/* <Resume_writer/> */}
-<WeatherApplication/>
+{/* <WeatherApplication/> */}
 </div>
   );
 }
