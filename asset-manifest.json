@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Pswd-Generator/static/css/main.6d53759b.css",
+    "main.js": "/Pswd-Generator/static/js/main.27ea6a4d.js",
+    "static/js/453.85e5e0ca.chunk.js": "/Pswd-Generator/static/js/453.85e5e0ca.chunk.js",
+    "index.html": "/Pswd-Generator/index.html",
+    "main.6d53759b.css.map": "/Pswd-Generator/static/css/main.6d53759b.css.map",
+    "main.27ea6a4d.js.map": "/Pswd-Generator/static/js/main.27ea6a4d.js.map",
+    "453.85e5e0ca.chunk.js.map": "/Pswd-Generator/static/js/453.85e5e0ca.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6d53759b.css",
+    "static/js/main.27ea6a4d.js"
+  ]
+}
